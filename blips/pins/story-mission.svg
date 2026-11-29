@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="56" height="64" viewBox="0 0 56 64">
+  <path d="M28 3C14.75 3 4 13.75 4 27c0 11.4 9.6 22.1 21.4 32.8a3.8 3.8 0 0 0 5.2 0C42.4 49.1 52 38.4 52 27 52 13.75 41.25 3 28 3Z" fill="#ffd166" stroke="#111111" stroke-width="3.5" stroke-linejoin="round"/>
+  <circle cx="28" cy="26.5" r="17.5" fill="rgba(255,255,255,0.14)"/>
+  <g fill="#111111" stroke="#111111" stroke-linecap="round" stroke-linejoin="round">
+    <text x="28" y="33" text-anchor="middle" font-family="Arial Black, Impact, sans-serif" font-size="19" font-weight="900" stroke="none">VI</text>
+  </g>
+</svg>

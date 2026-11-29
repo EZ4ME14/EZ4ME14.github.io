@@ -1,0 +1,25 @@
+{
+  "name": "Путівник Леоніди — Уся GTA VI в одному місці",
+  "short_name": "Леоніда GTA VI",
+  "description": "Повноекранна карта Леоніди (7 058 точок), 30 гайдів, секретні фішки керування, 104 образи з 3D-примірочною 360°, 90 авто та зброя.",
+  "start_url": "/uk/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#120a1c",
+  "theme_color": "#120a1c",
+  "lang": "uk",
+  "icons": [
+    {
+      "src": "/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
